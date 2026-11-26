@@ -4,6 +4,8 @@
 - **2027 Year**
 
 - **2026 Year**
+  - `2026.11.26`  中国科学院计算技术研究所研究成果荣获ICDM 2026 十年最高影响力论文奖 **[[LINK](https://mp.weixin.qq.com/s/KvdG6oWV-bkantIfxgeHOg)]**
+
   - `2026.11.22`  2026年钱伟长奖及博士学位论文激励计划揭晓：语言与知识计算专业委员会多位委员及其指导学生获表彰 **[[LINK](https://mp.weixin.qq.com/s/TeANVb36oSRr2aVRLpy88Q)]**
 
   - `2026.11.19`  中国科学院计算技术研究所领衔研究成果荣获CIKM 2026时间检验奖 **[[LINK](https://mp.weixin.qq.com/s/-lIjKx3Wow7quGoT9NyPhg)]**
