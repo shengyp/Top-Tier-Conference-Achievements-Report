@@ -1,6 +1,12 @@
 # Top-Tier-Conference-Achievements-Report
 
 
+- **征稿信息**
+  - `2026.11.29`  征稿启事 | 首届 AIGCTrustDetect 研讨会 @COLING 2027，澳门见 **[[LINK](https://mp.weixin.qq.com/s/wTLvLUalP-GagLnHJ7u-uw)]**
+
+  - `2026.11.27`  ISSRE 2027 征稿通知 **[[LINK](https://mp.weixin.qq.com/s/JNdDAEl5AOJ7woiVbLoN0A)]**
+
+
 - **2027 Year**
 
 - **2026 Year**
