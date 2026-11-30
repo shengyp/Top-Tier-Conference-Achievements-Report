@@ -2,6 +2,9 @@
 
 
 - **征稿信息**
+
+  - `2026.11.29`  ACL ARR十月轮次出分，Rebuttal新规、多轮分数参考及投递会议汇总！ **[[LINK](https://mp.weixin.qq.com/s/woYEHobCyx6LlyQMUDLI9w)]**
+
   - `2026.11.29`  征稿启事 | 首届 AIGCTrustDetect 研讨会 @COLING 2027，澳门见 **[[LINK](https://mp.weixin.qq.com/s/wTLvLUalP-GagLnHJ7u-uw)]**
 
   - `2026.11.29`  ACL ARR十月轮次出分，Rebuttal新规、多轮分数参考及投递会议汇总！ **[[LINK](https://mp.weixin.qq.com/s/woYEHobCyx6LlyQMUDLI9w)]**
