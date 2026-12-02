@@ -14,9 +14,13 @@
   - `2026.11.27`  ISSRE 2027 征稿通知 **[[LINK](https://mp.weixin.qq.com/s/JNdDAEl5AOJ7woiVbLoN0A)]**
 
 
+
 - **2027 Year**
 
 - **2026 Year**
+
+  - `2026.12.02`  TJUNLPer风采录 | 天津大学自然语言处理实验室史丹赴德国人工智能研究中心访学交流 **[[LINK](https://mp.weixin.qq.com/s/pR7qaG5h894Z9Wgq4oUduQ)]**
+
   - `2026.11.30`  快讯｜北邮GAMMA LAB三篇工作被WSDM 2027录用 **[[LINK](https://mp.weixin.qq.com/s/9MMeeON9ReUN2LHsekzJvw)]**
 
   - `2026.11.26`  中国科学院计算技术研究所研究成果荣获ICDM 2026 十年最高影响力论文奖 **[[LINK](https://mp.weixin.qq.com/s/KvdG6oWV-bkantIfxgeHOg)]**
@@ -106,6 +110,8 @@
   - `2026.05.09`  华东师大决策智能实验室9篇论文被ICML 2026录用   **[[LINK](https://mp.weixin.qq.com/s/536z_fhxUJpDJ-lK777Wbw)]**
 
   - `2026.05.09`  南京大学自然语言处理研究组多篇论文被ACL2026、ICML2026录用   **[[LINK](https://mp.weixin.qq.com/s/6roRa_ejjGJKP9ASP7allw)]**
+
+  - `2026.05.08`  学院新闻 | 人工智能学院王莉教授团队研究成果被CCF A类会议ICML（ International Conference on Machine Learning）2026录用   **[[LINK](https://mp.weixin.qq.com/s/JSn03UG127hwiANlcJCEaA)]**
 
   - `2026.05.08`  智能算法安全全国重点实验室9篇论文获ICML 2026录用   **[[LINK](https://mp.weixin.qq.com/s/XHdFfpsQ4wt961RCQSdRrQ)]**
 
