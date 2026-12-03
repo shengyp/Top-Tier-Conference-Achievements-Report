@@ -31,6 +31,8 @@
 
   - `2026.12.03`  团队博士生李果和刘海慧的两篇论文被 CCF A 类国际会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/g54gKtZUl010d2dqKkdHEQ)]**
 
+  - `2026.12.02`  智能信息处理实验室博士研究生贺业祺论文被多媒体领域国际权威期刊ACM TOMM录用 **[[LINK](https://mp.weixin.qq.com/s/LvKaOq9qzc0Rfyzic-s8hQ)]**
+  
   - `2026.12.02`  学术动态｜实验室研究论文被AAAI 2027主会录用 **[[LINK](https://mp.weixin.qq.com/s/n6dSLW5NOi0PSKlbAIwhhQ)]**
 
   - `2026.12.02`  MCAR-Lab两项研究工作被人工智能顶会AAAI 2027接收 **[[LINK](https://mp.weixin.qq.com/s/vq09w0SG7op8X2JX4ojqIA)]**
