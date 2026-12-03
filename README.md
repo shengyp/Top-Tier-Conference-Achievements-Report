@@ -21,7 +21,17 @@
 
 - **2026 Year**
 
+  - `2026.12.03`  本实验室7篇论文被人工智能顶级会议AAAI 2027录用，再次实现历史性突破 **[[LINK](hhttps://mp.weixin.qq.com/s/SbkFOF12P3XXc2MgXCOI3w)]**
+
+  - `2026.12.03`  新闻 | THUIR师生论文获AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/5mTdXllweoYmLE-uADmvog)]**
+  
+  - `2026.12.03`  AAAI 2027｜BIGSCITY实验室4篇论文获国际人工智能大会录用 **[[LINK](https://mp.weixin.qq.com/s/5mTdXllweoYmLE-uADmvog)]**
+
+  - `2026.12.03`  团队关于海事领域多模态大模型研究工作被AAAI2027录用 **[[LINK](https://mp.weixin.qq.com/s/Gpx54CUb8V08uHioRiIh4w)]**
+
   - `2026.12.03`  团队博士生李果和刘海慧的两篇论文被 CCF A 类国际会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/g54gKtZUl010d2dqKkdHEQ)]**
+
+  - `2026.12.02`  学术动态｜实验室研究论文被AAAI 2027主会录用 **[[LINK](https://mp.weixin.qq.com/s/n6dSLW5NOi0PSKlbAIwhhQ)]**
 
   - `2026.12.02`  MCAR-Lab两项研究工作被人工智能顶会AAAI 2027接收 **[[LINK](https://mp.weixin.qq.com/s/vq09w0SG7op8X2JX4ojqIA)]**
 
