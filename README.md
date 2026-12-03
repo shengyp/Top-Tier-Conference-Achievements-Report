@@ -21,10 +21,10 @@
 
 - **2026 Year**
 
-  - `2026.12.03`  本实验室7篇论文被人工智能顶级会议AAAI 2027录用，再次实现历史性突破 **[[LINK](hhttps://mp.weixin.qq.com/s/SbkFOF12P3XXc2MgXCOI3w)]**
+  - `2026.12.03`  本实验室7篇论文被人工智能顶级会议AAAI 2027录用，再次实现历史性突破 **[[LINK](https://mp.weixin.qq.com/s/SbkFOF12P3XXc2MgXCOI3w)]**
 
   - `2026.12.03`  新闻 | THUIR师生论文获AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/5mTdXllweoYmLE-uADmvog)]**
-  
+
   - `2026.12.03`  AAAI 2027｜BIGSCITY实验室4篇论文获国际人工智能大会录用 **[[LINK](https://mp.weixin.qq.com/s/5mTdXllweoYmLE-uADmvog)]**
 
   - `2026.12.03`  团队关于海事领域多模态大模型研究工作被AAAI2027录用 **[[LINK](https://mp.weixin.qq.com/s/Gpx54CUb8V08uHioRiIh4w)]**
