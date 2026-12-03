@@ -3,6 +3,8 @@
 
 - **征稿信息**
 
+  - `2026.12.02`  AAAI 2027放榜：同样的审稿分数，为什么有人中稿，有人被拒？ **[[LINK](https://mp.weixin.qq.com/s/a04xtz7dmiIWjTWFSXnR4Q)]**
+
   - `2026.11.30`  AAAI、ICLR、ARR即将放榜，2027年AI方向CCF-A/B/C类转投会议清单！ **[[LINK](https://mp.weixin.qq.com/s/8zfKYm_wQ3OqSKhh4Vbl7w)]**
 
   - `2026.11.29`  ACL ARR十月轮次出分，Rebuttal新规、多轮分数参考及投递会议汇总！ **[[LINK](https://mp.weixin.qq.com/s/woYEHobCyx6LlyQMUDLI9w)]**
@@ -18,6 +20,10 @@
 - **2027 Year**
 
 - **2026 Year**
+
+  - `2026.12.03`  团队博士生李果和刘海慧的两篇论文被 CCF A 类国际会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/g54gKtZUl010d2dqKkdHEQ)]**
+
+  - `2026.12.02`  MCAR-Lab两项研究工作被人工智能顶会AAAI 2027接收 **[[LINK](https://mp.weixin.qq.com/s/vq09w0SG7op8X2JX4ojqIA)]**
 
   - `2026.12.02`  TJUNLPer风采录 | 天津大学自然语言处理实验室史丹赴德国人工智能研究中心访学交流 **[[LINK](https://mp.weixin.qq.com/s/pR7qaG5h894Z9Wgq4oUduQ)]**
 
