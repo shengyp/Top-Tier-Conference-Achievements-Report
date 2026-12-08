@@ -21,6 +21,24 @@
 
 - **2026 Year**
 
+  - `2026.12.07`  北邮计算机学院多模态大数据智能分析与处理实验室叶冠华副研究员为第一作者的论文被第四十一届AAAI 2027（CCF A）会议录用 **[[LINK](https://mp.weixin.qq.com/s/KoDaa-g2ou3hZbqeFthAlQ)]**
+
+  - `2026.12.07`  中国科大数据智能实验室5篇论文被AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/UDJlvbcn96anW37tsj2omw)]**
+
+  - `2026.12.07`  北邮计算机学院多模态大数据智能分析与处理实验室叶冠华副研究员为第一作者的论文被第四十一届AAAI 2027（CCF A）会议录用 **[[LINK](https://mp.weixin.qq.com/s/KoDaa-g2ou3hZbqeFthAlQ)]**
+
+  - `2026.12.07`  ACL 2026 · 信息抽取与知识图谱方向综述（Part 1/2） **[[LINK](https://mp.weixin.qq.com/s/NawdIQQDg2aiMg-6fuClEQ)]**
+
+  - `2026.12.07`  DataSIG 实验室两篇论文获 KDD 2027 录用！ **[[LINK](https://mp.weixin.qq.com/s/W8Uii8ojkqb7qu14jaRfbw)]**
+
+  - `2026.12.07`  实验室关于过程奖励模型和中文毒性攻击的两篇论文被 AAAI2027 录用 **[[LINK](https://mp.weixin.qq.com/s/PMOsK3yg52hKGe4wYQ9cXQ)]**
+
+  - `2026.12.07`  喜报｜ICES研究成果被AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/WfTkjpiZtn6PALRT2xKQzA)]**
+
+  - `2026.12.06`  快讯｜北邮 GAMMA LAB 四篇工作被 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/tdLbNxkk7mqx7NhQQjohbw)]**
+
+  - `2026.12.05`  AML Lab 2 篇论文被国际学术会议AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/yYbTGncK4YQSRglhMCSuvg)]**
+
   - `2026.12.03`  本实验室7篇论文被人工智能顶级会议AAAI 2027录用，再次实现历史性突破 **[[LINK](https://mp.weixin.qq.com/s/SbkFOF12P3XXc2MgXCOI3w)]**
 
   - `2026.12.03`  新闻 | THUIR师生论文获AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/5mTdXllweoYmLE-uADmvog)]**
@@ -32,7 +50,7 @@
   - `2026.12.03`  团队博士生李果和刘海慧的两篇论文被 CCF A 类国际会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/g54gKtZUl010d2dqKkdHEQ)]**
 
   - `2026.12.02`  智能信息处理实验室博士研究生贺业祺论文被多媒体领域国际权威期刊ACM TOMM录用 **[[LINK](https://mp.weixin.qq.com/s/LvKaOq9qzc0Rfyzic-s8hQ)]**
-  
+
   - `2026.12.02`  学术动态｜实验室研究论文被AAAI 2027主会录用 **[[LINK](https://mp.weixin.qq.com/s/n6dSLW5NOi0PSKlbAIwhhQ)]**
 
   - `2026.12.02`  MCAR-Lab两项研究工作被人工智能顶会AAAI 2027接收 **[[LINK](https://mp.weixin.qq.com/s/vq09w0SG7op8X2JX4ojqIA)]**
