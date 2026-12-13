@@ -21,7 +21,6 @@
 
 - **2026 Year**
 
-
   - `2026.12.10`  AAAI 2027｜BIGSCITY实验室论文MobiWeaver获AISI录用 **[[LINK](https://mp.weixin.qq.com/s/LC9L1R2eX_uM5crxt97VAQ)]**
 
   - `2026.12.10`  北京大学MIPL研究室的2篇论文被AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/Eplp3LW3_6xelFDmM0Eweg)]**
