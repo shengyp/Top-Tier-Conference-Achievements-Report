@@ -21,6 +21,8 @@
 
 - **2026 Year**
 
+  - `2026.12.14`  论文录用｜课题组论文被人工智能国际学术会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/-oWyGEH_RgShyuM38y5tAQ)]**
+
   - `2026.12.10`  AAAI 2027｜BIGSCITY实验室论文MobiWeaver获AISI录用 **[[LINK](https://mp.weixin.qq.com/s/LC9L1R2eX_uM5crxt97VAQ)]**
 
   - `2026.12.10`  北京大学MIPL研究室的2篇论文被AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/Eplp3LW3_6xelFDmM0Eweg)]**
@@ -77,6 +79,8 @@
 
   - `2026.11.17`  AML Lab 2 篇论文被国际学术会议KDD 2027首轮录用 **[[LINK](https://mp.weixin.qq.com/s/N0XAjUqlXOhdXqsFJjRlKQ)]**
 
+  - `2026.11.16`  论文录用 | 课题组工作被国际学术会议WSDM 2027接收 **[[LINK](https://mp.weixin.qq.com/s/YNi4zDBa1hEwFk6_pgHxAQ)]**
+  
   - `2026.11.16`  重磅喜讯！赵翔宇教授荣获IEEE ICDM 2026 Tao Li Award **[[LINK](https://mp.weixin.qq.com/s/dLZNU5rzKWhZ1wSrea8iBg)]**
 
   - `2026.11.16`  团队2篇论文被SIGKDD2027录用 **[[LINK](https://mp.weixin.qq.com/s/uUVGEuRpqFWswNWTzXmKVQ)]**
