@@ -21,6 +21,8 @@
 
 - **2026 Year**
 
+  - `2026.12.15`  AAAI 2027 +3！港中深 T-Lab 实验室三篇论文获录用 **[[LINK](https://mp.weixin.qq.com/s/xCTgYdfKYgCpsVbMmP4yng)]**
+
   - `2026.12.14`  论文录用｜课题组论文被人工智能国际学术会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/-oWyGEH_RgShyuM38y5tAQ)]**
 
   - `2026.12.10`  AAAI 2027｜BIGSCITY实验室论文MobiWeaver获AISI录用 **[[LINK](https://mp.weixin.qq.com/s/LC9L1R2eX_uM5crxt97VAQ)]**
@@ -71,6 +73,8 @@
 
   - `2026.11.26`  中国科学院计算技术研究所研究成果荣获ICDM 2026 十年最高影响力论文奖 **[[LINK](https://mp.weixin.qq.com/s/KvdG6oWV-bkantIfxgeHOg)]**
 
+  - `2026.11.25`  ACL 2026 · 幻觉检测与事实性方向综述（Part 2/2） **[[LINK](https://mp.weixin.qq.com/s/pAFdo5ziPN8dmpTt0PnmvQ)]**
+
   - `2026.11.22`  2026年钱伟长奖及博士学位论文激励计划揭晓：语言与知识计算专业委员会多位委员及其指导学生获表彰 **[[LINK](https://mp.weixin.qq.com/s/TeANVb36oSRr2aVRLpy88Q)]**
 
   - `2026.11.19`  中国科学院计算技术研究所领衔研究成果荣获CIKM 2026时间检验奖 **[[LINK](https://mp.weixin.qq.com/s/-lIjKx3Wow7quGoT9NyPhg)]**
@@ -80,7 +84,7 @@
   - `2026.11.17`  AML Lab 2 篇论文被国际学术会议KDD 2027首轮录用 **[[LINK](https://mp.weixin.qq.com/s/N0XAjUqlXOhdXqsFJjRlKQ)]**
 
   - `2026.11.16`  论文录用 | 课题组工作被国际学术会议WSDM 2027接收 **[[LINK](https://mp.weixin.qq.com/s/YNi4zDBa1hEwFk6_pgHxAQ)]**
-  
+
   - `2026.11.16`  重磅喜讯！赵翔宇教授荣获IEEE ICDM 2026 Tao Li Award **[[LINK](https://mp.weixin.qq.com/s/dLZNU5rzKWhZ1wSrea8iBg)]**
 
   - `2026.11.16`  团队2篇论文被SIGKDD2027录用 **[[LINK](https://mp.weixin.qq.com/s/uUVGEuRpqFWswNWTzXmKVQ)]**
