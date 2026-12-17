@@ -3,6 +3,10 @@
 
 - **征稿信息**
 
+  - `2026.12.17`  通用人工智能实验室招聘启事 **[[LINK](https://mp.weixin.qq.com/s/Y7NIOnDgNomM_sVISrmlGw)]**
+
+  - `2026.12.16`  【ISSTA 2027 Research Track Call for Papers】投稿系统现已开放，欢迎高校、科研机构和企业的研究人员积极投稿！ **[[LINK](https://mp.weixin.qq.com/s/GwWzl7OPb443VHifClo_5Q)]**
+
   - `2026.12.02`  AAAI 2027放榜：同样的审稿分数，为什么有人中稿，有人被拒？ **[[LINK](https://mp.weixin.qq.com/s/a04xtz7dmiIWjTWFSXnR4Q)]**
 
   - `2026.11.30`  AAAI、ICLR、ARR即将放榜，2027年AI方向CCF-A/B/C类转投会议清单！ **[[LINK](https://mp.weixin.qq.com/s/8zfKYm_wQ3OqSKhh4Vbl7w)]**
@@ -21,13 +25,21 @@
 
 - **2026 Year**
 
+  - `2026.12.16`  AAAI 也是扛不住了，2028起按篇收费，一篇 20 美元不退 **[[LINK](https://mp.weixin.qq.com/s/bmIqQCmMaklB3rY6h4CAvw)]**
+
+  - `2026.12.15`  大连理工大学教育部重点实验室的3篇论文分别被AAAI 2027、IJCV、ACM MM 2026录用 **[[LINK](https://mp.weixin.qq.com/s/0VoK5S-RfZFibbIla1Nupg)]**
+  
   - `2026.12.15`  AAAI 2027 +3！港中深 T-Lab 实验室三篇论文获录用 **[[LINK](https://mp.weixin.qq.com/s/xCTgYdfKYgCpsVbMmP4yng)]**
 
   - `2026.12.14`  论文录用｜课题组论文被人工智能国际学术会议 AAAI 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/-oWyGEH_RgShyuM38y5tAQ)]**
 
+  - `2026.12.10`  ACL 2026 · 检索增强生成与知识方向综述（Part 3/3）**[[LINK](https://mp.weixin.qq.com/s/86wgZRROLFrDtIkmzubzEA)]**
+
   - `2026.12.10`  AAAI 2027｜BIGSCITY实验室论文MobiWeaver获AISI录用 **[[LINK](https://mp.weixin.qq.com/s/LC9L1R2eX_uM5crxt97VAQ)]**
 
   - `2026.12.10`  北京大学MIPL研究室的2篇论文被AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/Eplp3LW3_6xelFDmM0Eweg)]**
+
+  - `2026.12.09`  网络智能研究中心7篇论文被AAAI 2027录用 **[[LINK](https://mp.weixin.qq.com/s/bPPrnw9fkf9mwIX95nsV4Q)]**
 
   - `2026.12.07`  北邮计算机学院多模态大数据智能分析与处理实验室叶冠华副研究员为第一作者的论文被第四十一届AAAI 2027（CCF A）会议录用 **[[LINK](https://mp.weixin.qq.com/s/KoDaa-g2ou3hZbqeFthAlQ)]**
 
@@ -99,6 +111,9 @@
 
   - `2026.11.06`  研究所涂耿、陈诗炜同学分获CCL 2026亮点论文与亮点海报
    **[[LINK](https://mp.weixin.qq.com/s/bloAncCUs7YszBUmnvwwLQ)]**
+
+  - `2026.11.06`  ACL 2026 · 大模型评测与分析方向综述（Part 3/3）
+   **[[LINK](https://mp.weixin.qq.com/s/jw-52azX75mzitBWNxfTvQ)]**
 
   - `2026.11.04`  喜报｜我实验室论文荣获 EMNLP 2026 SAC Highlight Award
    **[[LINK](https://mp.weixin.qq.com/s/hxdto0JeBUr_i1NdRu3KDg)]**
