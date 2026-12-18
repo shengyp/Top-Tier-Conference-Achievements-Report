@@ -5,6 +5,8 @@
 
   - `2026.12.17`  通用人工智能实验室招聘启事 **[[LINK](https://mp.weixin.qq.com/s/Y7NIOnDgNomM_sVISrmlGw)]**
 
+  - `2026.12.16`  AAAI 也是扛不住了，2028起按篇收费，一篇 20 美元不退 **[[LINK](https://mp.weixin.qq.com/s/bmIqQCmMaklB3rY6h4CAvw)]**
+
   - `2026.12.16`  【ISSTA 2027 Research Track Call for Papers】投稿系统现已开放，欢迎高校、科研机构和企业的研究人员积极投稿！ **[[LINK](https://mp.weixin.qq.com/s/GwWzl7OPb443VHifClo_5Q)]**
 
   - `2026.12.02`  AAAI 2027放榜：同样的审稿分数，为什么有人中稿，有人被拒？ **[[LINK](https://mp.weixin.qq.com/s/a04xtz7dmiIWjTWFSXnR4Q)]**
@@ -25,7 +27,11 @@
 
 - **2026 Year**
 
-  - `2026.12.16`  AAAI 也是扛不住了，2028起按篇收费，一篇 20 美元不退 **[[LINK](https://mp.weixin.qq.com/s/bmIqQCmMaklB3rY6h4CAvw)]**
+  - `2026.12.18`  北京大学MIPL研究室的8篇论文被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/V8nLkLvjjq4ZRcKVh1cQ0g)]**
+
+  - `2026.12.17`  “东北大学知识图谱研究组”大模型推理研究工作被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/Wlcb4p-FS8k1dU8_I5Us1g)]**
+
+  - `2026.12.16`  小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026 **[[LINK](https://mp.weixin.qq.com/s/NstlOw0pumK0fT4ke_drIA)]**
 
   - `2026.12.15`  大连理工大学教育部重点实验室的3篇论文分别被AAAI 2027、IJCV、ACM MM 2026录用 **[[LINK](https://mp.weixin.qq.com/s/0VoK5S-RfZFibbIla1Nupg)]**
   
