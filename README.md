@@ -27,6 +27,8 @@
 
 - **2026 Year**
 
+  - `2026.12.18`  成果｜五篇论文入选 ICLR 2027 **[[LINK](https://mp.weixin.qq.com/s/w418f1kIn2beqRjxt8qkHg)]**
+  
   - `2026.12.18`  北京大学MIPL研究室的8篇论文被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/V8nLkLvjjq4ZRcKVh1cQ0g)]**
 
   - `2026.12.17`  “东北大学知识图谱研究组”大模型推理研究工作被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/Wlcb4p-FS8k1dU8_I5Us1g)]**
