@@ -27,9 +27,17 @@
 
 - **2026 Year**
 
+  - `2026.12.19`  AML Lab 3 篇论文被国际学术会议ICLR 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/OIhAtZhFcxsPThhwPwxEYA)]**
+
+  - `2026.12.18`  网络智能研究中心3篇论文被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/DnjkRxI24ncqST4QIRWdvQ)]**
+
+  - `2026.12.18`  郭明媛同学的论文被CCF-A类国际会议ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/C7wpfu2WRj8TJxXnOxiksg)]**
+
   - `2026.12.18`  成果｜五篇论文入选 ICLR 2027 **[[LINK](https://mp.weixin.qq.com/s/w418f1kIn2beqRjxt8qkHg)]**
-  
+
   - `2026.12.18`  北京大学MIPL研究室的8篇论文被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/V8nLkLvjjq4ZRcKVh1cQ0g)]**
+
+  - `2026.12.17`  AAAI 2027｜高德7篇论文被收录！ **[[LINK](https://mp.weixin.qq.com/s/5g-s8qLaPl2GFsCu8xfsvA)]**
 
   - `2026.12.17`  “东北大学知识图谱研究组”大模型推理研究工作被ICLR 2027录用 **[[LINK](https://mp.weixin.qq.com/s/Wlcb4p-FS8k1dU8_I5Us1g)]**
 
