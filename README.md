@@ -26,6 +26,8 @@
 - **2027 Year**
 
 - **2026 Year**
+  
+  - `2026.12.19`  复旦大学数据智能与社会计算实验室六篇论文被 ICLR 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/d80wvyvMf3yXOXYtYs6mEw)]**
 
   - `2026.12.19`  AML Lab 3 篇论文被国际学术会议ICLR 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/OIhAtZhFcxsPThhwPwxEYA)]**
 
