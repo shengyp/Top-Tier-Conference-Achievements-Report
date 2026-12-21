@@ -26,6 +26,12 @@
 - **2027 Year**
 
 - **2026 Year**
+
+  - `2026.12.21`  喜报｜实验室论文被人工智能领域国际顶级会议 ICLR 2027 接收 **[[LINK](https://mp.weixin.qq.com/s/GL0XaJyVUZVD0rfbHQDucw)]**
+
+  - `2026.12.20`  团队一项研究工作被ICLR2027录用 **[[LINK](https://mp.weixin.qq.com/s/LMRHtJFYU1rGhF-GKFHfqQ)]**
+
+  - `2026.12.20`  喜报：我系师生论文被人工智能领域国际顶会 ICLR录用 **[[LINK](https://mp.weixin.qq.com/s/GYgW8762-zKPNqk4X_0YJA)]**
   
   - `2026.12.19`  复旦大学数据智能与社会计算实验室六篇论文被 ICLR 2027 录用 **[[LINK](https://mp.weixin.qq.com/s/d80wvyvMf3yXOXYtYs6mEw)]**
 
@@ -126,6 +132,8 @@
   - `2026.11.14`  热烈祝贺AML Lab荣获CIKM 2026 Best Student Full Research Paper！ **[[LINK](https://mp.weixin.qq.com/s/Z9YvJX7lWmfa9w68aICKsQ)]**
 
   - `2026.11.14`  数据与智能实验室师生文章获KDD 2027录用 **[[LINK](https://mp.weixin.qq.com/s/mGkyfDs9BNcmVYHB5DQwaA)]**
+
+  - `2026.11.07`  北京大学MIPL研究室的2篇论文被CJE录用 **[[LINK](https://mp.weixin.qq.com/s/PHtTrDE2L4WkXNoV7uCnQg)]**
 
   - `2026.11.06`  研究所涂耿、陈诗炜同学分获CCL 2026亮点论文与亮点海报
    **[[LINK](https://mp.weixin.qq.com/s/bloAncCUs7YszBUmnvwwLQ)]**
